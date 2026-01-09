@@ -1,0 +1,1 @@
+this is the default livekit dir for a python agent creation
